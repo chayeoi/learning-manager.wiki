@@ -6,12 +6,25 @@
 - Papers to Responses (One-to-Many)
 - Organizations to Papers (One-to-Many)
 
+## Commands
+
+- Create user.
+- Create response to paper.
+- Create paper to organization.
+
+- Update user.
+- Update response to paper.
+- Delete paper to organization.
+
+- Delete user.
+- Delete paper to organization.
+
 ## Queries
 
-- list organizations by user
-- list users by organization
-- list papers by organization
-- list responses by paper
+- Read organizations by user.
+- Read users by organization.
+- Read papers by organization.
+- Read responses by paper.
 
 ## Firestore
 
