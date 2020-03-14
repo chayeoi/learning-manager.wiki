@@ -8,23 +8,34 @@
 
 ## Commands
 
+### Create
+
 - Create user.
-- Create response to paper.
 - Create paper to organization.
+- Create response to paper.
+
+### Update
 
 - Update user.
+- Update paper to organization.
 - Update response to paper.
-- Delete paper to organization.
+
+### Delete
 
 - Delete user.
 - Delete paper to organization.
 
 ## Queries
 
+### Read
+
+- Read user.
 - Read organizations by user.
-- Read users by organization.
 - Read papers by organization.
 - Read responses by paper.
+- Read users by organization.
+- Read paper.
+- Read papers by user.
 
 ## Firestore
 
