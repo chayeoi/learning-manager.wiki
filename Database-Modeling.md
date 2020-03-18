@@ -48,7 +48,7 @@ users/{userID}
   - photoURL (string)
   - tel (number)
   - role ('teacher' | 'student' | 'guardian')
-  - schools? (UID[])
+  - organizations? (UID[])
 
 organizations/{organizationID}
   - name (string)
