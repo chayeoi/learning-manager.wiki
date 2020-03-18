@@ -36,6 +36,7 @@
 - Read users by organization.
 - Read paper.
 - Read papers by user.
+- Read responoses by user.
 
 ## Firestore
 
